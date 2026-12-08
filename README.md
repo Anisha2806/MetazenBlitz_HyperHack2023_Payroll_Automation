@@ -1,11 +1,5 @@
-from pathlib import Path
-import pypandoc
 
-content = r"""# MetazenBlitz HyperHack 2023 — Payroll Automation
-
-A UiPath-based payroll automation project developed for **HyperHack 2023**. It manages employee records, attendance, salary calculations, pending payments, and salary disbursement through UiPath workflows and external JSON-based HTTP services.
-
-> **Repository status:** This is a UiPath Studio prototype. External HTTP endpoints and machine-specific Windows paths must be configured before use.
+content = "# MetazenBlitz HyperHack 2023 — Payroll Automation\n\nA UiPath-based payroll automation project developed for **HyperHack 2023**. The project uses multiple UiPath processes and HTTP activities to manage employee records, calculate monthly salary, update attendance, track pending payments, and process salary delivery through an external data service.\n\n> **Repository status:** This is a UiPath Studio prototype. It depends on external HTTP endpoints and local Windows paths that must be configured before it can run in another environment
 
 ## Table of Contents
 
@@ -323,6 +317,3 @@ Contributions can focus on:
 - Splitting duplicate modules into reusable components
 """
 
-output_path = "/mnt/data/README.md"
-pypandoc.convert_text(content, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
-print(f"Created: {output_path}")
